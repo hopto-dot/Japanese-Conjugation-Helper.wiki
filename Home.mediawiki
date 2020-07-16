@@ -28,3 +28,5 @@ Word lookup is the most useful command, it shows you many different conjugation 
 * **"interesting 2"** this will search for two words with the definition of 'interesting', the program will then ask you which definition you would like to conjugate.
 * **"本 10"** this will search for 10 words which contains the kanji '本' which means 'book'
 * **"hon 20"** this will search for 20 definitions of the word hon (AKA ほん・本)
+
+## **This wiki will be updated with information on all the commands, but for now use the "/help [command]" command in the program and replace [command] with the command you want information on.**
