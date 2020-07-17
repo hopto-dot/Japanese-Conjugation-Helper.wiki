@@ -51,7 +51,7 @@ This command is used for, you guessed it, practising your reading. While this co
 
 First, to make the AHK script (ExampleSentences.ahk) work you need to [download AutoHotkey](https://autohotkey.com/download/), this is necessary and won't work if you skip this step. Run the installer like any other program.
 
-Now you will be able to open ExampleSentences.ahk. Open the file, you might not notice anything happen. This is fine because the AHK file is open in the background (see below). Do not worry, AHK takes up less than 1% CPU usage and usually much less than that.
+Now you will be able to open ExampleSentences.ahk. Open the file, you might not notice anything happen. This is fine because the AHK file is open in the background (see image below). Do not worry, AHK takes up less than 1% CPU usage and usually much less than that.
 
 ![](https://i.imgur.com/o60jAKs.png) ![Low CPU](https://i.imgur.com/Zln1Ih2.png) 
 
