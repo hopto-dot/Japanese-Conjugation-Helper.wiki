@@ -47,11 +47,11 @@ Replace [word] with a Japanese word, a Japanese word using Romaji (English lette
 **When in the quiz you can only answer using Japanese input and kanji, so for example you would have to input "習った" instead of "ならった" or "naratta".**
 
 ### Reading practice
-This command is used for, you guessed it, practising your reading. While this command is usable with the AHK file, it is **highly** recommended that you use it. My instructions below mostly assume you are using the ExampleSentences.ahk file. This command is basically just a flashcard maker but for sentences, you input example sentences and there meaning and it will test you on them, this is why it is important to use the AHK file because it will generate the example sentences for you which means you don't know what the meanings are (and it's automatic which is a plus).
+This command is used for, you guessed it, practising your reading. While this command is usable with the AHK file, it is **highly** recommended that you use it. My instructions below mostly assume you are using the ReadingPractice.ahk file, you can download it from the [latest version](https://github.com/hopto-dot/Japanese-Conjugation-Helper/releases) of the program. This command is basically just a flashcard maker but for sentences, you input example sentences and there meaning and it will test you on them, this is why it is important to use the AHK file because it will generate the example sentences for you which means you don't know what the meanings are (and it's automatic which is a plus).
 
-First, to make the AHK script (ExampleSentences.ahk) work you need to [download AutoHotkey](https://autohotkey.com/download/), this is necessary and won't work if you skip this step. Run the installer like any other program.
+First, to make the AHK script (ReadingPractice.ahk) work you need to [download AutoHotkey](https://autohotkey.com/download/), this is necessary and won't work if you skip this step. Run the installer like any other program.
 
-Now you will be able to open ExampleSentences.ahk. Open the file, you might not notice anything happen. This is fine because the AHK file is open in the background (see image below). Do not worry, AHK takes up less than 1% CPU usage and usually much less than that.
+Now you will be able to open ReadingPractice.ahk. Open the file, you might not notice anything happen. This is fine because the AHK file is open in the background (see image below). Do not worry, AHK takes up less than 1% CPU usage and usually much less than that.
 
 ![](https://i.imgur.com/o60jAKs.png) ![Low CPU](https://i.imgur.com/Zln1Ih2.png) 
 
