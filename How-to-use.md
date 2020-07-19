@@ -11,10 +11,11 @@ This program's main use is to conjugate verb, adjectives and nouns however it ha
 
 ***
 ## How to use each command:
-How syntaxes are formatted:
-Parameters inside [] mean that you have to include that parameter
-Parameters inside {} meaning that it is optional to have that parameter
+**How syntaxes are formatted: 
+When you type in a parameter you type in "[]" or "{}", these are to show the type of parameter in the wiki and how to use them.**
 
+* **Parameters inside [] means it is a required parameter**
+* **Parameters inside {} means it is an optional parameter
 
 ### Word Lookup
 **_Note: Word Lookup is the only command that doesn't use a "/"._**
