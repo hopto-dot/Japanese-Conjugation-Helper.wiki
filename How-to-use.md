@@ -3,7 +3,7 @@
 This program's main use is to conjugate verb, adjectives and nouns however it has other handy commands you can execute.
 
 ***
-## **List of commands:**
+# **List of commands:**
 * Word Lookup - looks up any word or phrase
 * /p - conjugation practice (practice conjugating a word of your choice into different forms)
 * /r - reading practice (essentially a flash card creator)
