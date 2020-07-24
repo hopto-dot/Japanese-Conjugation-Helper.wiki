@@ -1,5 +1,5 @@
 # **Welcome to the Japanese-Conjugation-Helper wiki!**
-
+## **NOTE: The wiki is not fully up to date, some of the missing information is in the release notes (the download page)**
 This program's main use is to conjugate verb, adjectives and nouns however it has other handy commands you can execute.
 
 ***
