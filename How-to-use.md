@@ -8,14 +8,14 @@
 * /h or /help (brings up more information about a command, not as detailed as the Wiki)
 
 ***
-## How to use each command:
+# How to use each command:
 **How syntaxes are formatted: 
 When you type in a parameter you type in "[]" or "{}", these are to show the type of parameter in the wiki and how to use them.**
 
 * **Parameters inside [] means it is a required parameter**
 * **Parameters inside {} means it is an optional parameter
 
-### Word Lookup
+## Word Lookup
 **_Note: Word Lookup is the only command that doesn't use a "/"._**
 
 Word lookup is the most useful command, it shows you many different conjugation of the word you inputted. Nouns will bring up the least information because it doesn't have "conjugations" but instead "tenses". Adjectives bring up the second most information and verbs bring up the most because they have the most amount of conjugations. 
@@ -40,7 +40,7 @@ To use a **Second Request**, all you have to do is search for a word and then on
 * **"anki"** - this will copy to your clipboard an "anki-friendly" string, this is useful for copying to fields in your Anki decks and therefore lets you create cards faster.
 * **"kanji"** - this will copy to your clipboard the kanji information, this could be useful for anki too.
 
-### Conjugation Practice
+## Conjugation Practice
 This command is useful for practising conjugations, it generates a quiz where the program will ask you to conjugate the verb/adjective into different forms, getting conjugates correct will increase you score while failing to conjugate the word correctly decreases it.
 
 _Syntax: /p [word]_
@@ -55,7 +55,7 @@ Replace [word] with a Japanese word, a Japanese word using Romaji (English lette
 **Note:**
 **When in the quiz you can only answer using Japanese input and kanji, so for example you would have to input "習った" instead of "ならった" or "naratta".**
 
-### Reading practice
+## Reading practice
 This command is used for, you guessed it, practising your reading. While this command is usable with the AHK file, it is **highly** recommended that you use it. My instructions below mostly assume you are using the ReadingPractice.ahk file, you can download it from the [latest version](https://github.com/hopto-dot/Japanese-Conjugation-Helper/releases) of the program. This command is basically just a flashcard maker but for sentences, you input example sentences and there meaning and it will test you on them, this is why it is important to use the AHK file because it will generate the example sentences for you which means you don't know what the meanings are (and it's automatic which is a plus).
 
 First, to make the AHK script (ReadingPractice.ahk) work you need to [download AutoHotkey](https://autohotkey.com/download/), this is necessary and won't work if you skip this step. Run the installer like any other program.
@@ -77,7 +77,7 @@ _/r |[Japanese Sentence] ^ [English Sentence]_
 Replace, [Japanese Sentence] with a Japanese sentence and [English Sentence] with its meaning, the "^" **should** be between these two. For more than one sentence, just repeat the pattern like so:
 _/r |[Japanese Sentence] ^ [English Sentence]|[Japanese Sentence] ^ [English Sentence]|[Japanese Sentence] ^ [English Sentence]_
 
-### /help command
+## /help command
 To get help on a command follow the syntax below (in double quotes):
 "/help [command]" OR /h [command]
 
