@@ -31,7 +31,7 @@ _This word contains **"Second Requestions"**: more information can be found at t
 * **{s=}** 1 by default, this parameter determines the amount of results that are shown, simply type "s=" then a number in the range 1-4. 4 being the least amout of results and 1 being the most, 3 and 4 brings up more advanced information only. 
 * {results} this is the number of results you want to search for, simply add a number at the end
 
-Here are some examples:
+**Here are some examples:**
 * **"面白い"** searches the word 'interesting'
 * **"omoshiroi s=2"** searches for the word 'interesting' but the results that are shown will be a little less
 * **"interesting 2"** this will search for two Japanese words with the definition 'interesting'
