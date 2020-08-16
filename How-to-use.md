@@ -43,6 +43,7 @@ To use a **Second Request**, all you have to do is search for a word and then on
 
 ## Conjugation Practice
 **Note: This feature is a bit broken**
+
 This command is useful for practising conjugations, it generates a quiz where the program will ask you to conjugate the verb/adjective into different forms, getting conjugates correct will increase you score while failing to conjugate the word correctly decreases it.
 
 _Syntax: /p [word]_
