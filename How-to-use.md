@@ -2,7 +2,8 @@
 
 ***
 # **List of commands:**
-* Word Lookup - looks up any word or phrase
+* Word Lookup - looks up any word, phrase or sentence
+* ! - translates anything
 * /p - conjugation practice (practice conjugating a word of your choice into different forms)
 * /r - reading practice (essentially a flash card creator)
 * /prefs - Lets you change program settings, these are saved for the next time you use the program.
