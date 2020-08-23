@@ -1,6 +1,3 @@
-# **Welcome to the Japanese-Conjugation-Helper wiki!**
-
-***
 # **List of commands:**
 * Word Lookup - looks up any word, phrase or sentence
 * ! - translates anything
