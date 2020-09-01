@@ -1,6 +1,7 @@
 # **List of commands:**
 * Word Lookup - looks up any word, phrase or sentence
 * ! - translates anything
+* /k - Enter a string of Japanese test and get tested on all the kanji in that string
 * /p - conjugation practice (practice conjugating a word of your choice into different forms)
 * /r - reading practice (essentially a flash card creator)
 * /prefs - Lets you change program settings, these are saved for the next time you use the program.
