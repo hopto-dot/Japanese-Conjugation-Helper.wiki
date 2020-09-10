@@ -42,7 +42,7 @@ To use a **Second Request**, all you have to do is search for a word and then on
 
 ## Kanji Test
 Generates a test for a string of kanji that you input.
-1. do '/k', then input the a line of Japanese Kanji; this can be a Japanese sentence or just kanji alone.
+1. Do '/k', then input the a line of Japanese Kanji; this can be a Japanese sentence or just kanji alone.
 2. Next, specify what you want to be tested on, type "yes" for each thing you want to be tested on
 3. Type the answers for each kanji - for Kanji meanings if there are a lot of them, you will be asked to enter two.
 
