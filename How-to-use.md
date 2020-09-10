@@ -1,10 +1,11 @@
 # **List of commands:**
-* Word Lookup - looks up any word, phrase or sentence
-* ! - translates anything
-* /k - Enter a string of Japanese test and get tested on all the kanji in that string
+*Most useful commands are in bold*
+* **Word Lookup** - looks up any word, phrase or sentence
+* **Translator** - translates English into Japanese, or Japanese into English
+* **/k** - Enter a string of Japanese test and get tested on all the kanji in that string
 * /p - conjugation practice (practice conjugating a word of your choice into different forms)
 * /r - reading practice (essentially a flash card creator)
-* /prefs - Lets you change program settings, these are saved for the next time you use the program.
+* **/prefs** - Lets you change program settings, these are saved for the next time you use the program.
 * /h or /help (brings up more information about a command, not as detailed as the Wiki)
 
 ***
@@ -39,6 +40,9 @@ _This word contains **"Second Requests"**: more information can be found at the 
 To use a **Second Request**, all you have to do is search for a word and then once all the information has been displayed, type one of the following:
 * **"anki"** - this will copy to your clipboard an "anki-friendly" string, this is useful for copying to fields in your Anki decks and therefore lets you create cards faster.
 * **"kanji"** - this will copy to your clipboard the kanji information, this could be useful for anki too.
+
+## Translator
+Do '!' then English or Japanese and it will translate English into Japanese, or Japanese into English.
 
 ## Kanji Test
 Generates a test for a string of kanji that you input.
