@@ -40,6 +40,12 @@ To use a **Second Request**, all you have to do is search for a word and then on
 * **"anki"** - this will copy to your clipboard an "anki-friendly" string, this is useful for copying to fields in your Anki decks and therefore lets you create cards faster.
 * **"kanji"** - this will copy to your clipboard the kanji information, this could be useful for anki too.
 
+## Kanji Test
+Generates a test for a string of kanji that you input.
+1. do '/k', then input the a line of Japanese Kanji; this can be a Japanese sentence or just kanji alone.
+2. Next, specify what you want to be tested on, type "yes" for each thing you want to be tested on
+3. Type the answers for each kanji - for Kanji meanings if there are a lot of them, you will be asked to enter two.
+
 ## Conjugation Practice
 **Note: This feature is a bit broken**
 
