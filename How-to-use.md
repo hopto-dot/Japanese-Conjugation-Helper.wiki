@@ -10,6 +10,7 @@
 * /p - conjugation practice (practice conjugating a word of your choice into different forms)
 * /r - reading practice (essentially a flash card creator)
 * /h or /help (brings up more information about a command, not as detailed as the Wiki)
+* /ranki - Reverse Anki: Generate reverse anki cards (no documentation yet)
 
 ***
 # How to use each command:
