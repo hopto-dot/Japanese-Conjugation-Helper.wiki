@@ -4,9 +4,11 @@
 * **Translator** - translates English into Japanese, or Japanese into English
 * **Kanji Information** - Enter Japanese text and detailed information on all the kanji
 * **Kanji Test** - Enter Japanese text and get tested on all the kanji
+* **/history** - See you last 40 searches
+* **/b** Instantly go back to your last search (no internet connection needed)
+* **/prefs** - Lets you change program settings, these are saved for the next time you use the program.
 * /p - conjugation practice (practice conjugating a word of your choice into different forms)
 * /r - reading practice (essentially a flash card creator)
-* **/prefs** - Lets you change program settings, these are saved for the next time you use the program.
 * /h or /help (brings up more information about a command, not as detailed as the Wiki)
 
 ***
