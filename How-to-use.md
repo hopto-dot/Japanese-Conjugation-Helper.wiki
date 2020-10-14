@@ -1,7 +1,7 @@
 # **List of commands:**
 *Most useful commands are in bold*
-* **[Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#Word Lookup)** - looks up any word, phrase or sentence
-* **[Translator](Word Lookup)** - translates English into Japanese, or Japanese into English
+* **(Word Lookup)[https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#Word Lookup]** - looks up any word, phrase or sentence
+* **(Translator)[https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#Translator]** - translates English into Japanese, or Japanese into English
 * **Kanji Information** - Enter Japanese text and detailed information on all the kanji
 * **Kanji Test** - Enter Japanese text and get tested on all the kanji
 * **/history** - See you last 40 searches
