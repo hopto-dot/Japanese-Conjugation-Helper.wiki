@@ -43,6 +43,7 @@ _This word contains **"Second Requests"**: more information can be found at the 
 * **"本 10"** this will search for 10 words which contains the kanji '本' which means 'book'
 * **"hon s=4 20"** this will search for 20 definitions of the word hon (AKA ほん or 本), it will show the smallest amount of information
 
+### Second requests
 To use a **Second Request**, all you have to do is search for a word and then once all the information has been displayed, type one of the following:
 * **"anki"** - this will copy to your clipboard an "anki-friendly" string, this is useful for copying to fields in your Anki decks and therefore lets you create cards faster.
 * **"kanji"** - this will copy to your clipboard the kanji information, this could be useful for anki too.
