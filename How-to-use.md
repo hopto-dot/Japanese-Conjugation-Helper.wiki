@@ -1,5 +1,5 @@
-# **List of commands:**
-*Most useful commands are in bold*
+# **Index:**
+### *Most useful commands are in bold*
 * **[Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup)** - looks up any word, phrase or sentence
 * **[Translator](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#translator)** - translates English into Japanese, or Japanese into English
 * **[Kanji Information](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#kanji-information)** - Enter Japanese text and detailed information on all the kanji
@@ -11,7 +11,8 @@
 * [/r](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#reading-practice) - reading practice (essentially a flash card creator)
 * [/h or /help](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#help-command) (brings up more information about a command, not as detailed as the Wiki)
 * /ranki - Reverse Anki: Generate reverse anki cards (no documentation yet)
-
+* **[Last Requests](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#last-requests)
+[S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter)**
 ***
 # How to use each command:
 **How syntaxes are formatted: 
