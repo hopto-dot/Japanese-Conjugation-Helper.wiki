@@ -95,10 +95,11 @@ Type /prefs and you can change program settings
 _(this command is not fully updated, it will be soon)_
 
 ## /help command
-To get help on a command follow the syntax below (in double quotes):
-"/help [command]" OR /h [command]
+Get information about a command:
 
-Replace [command] with the command you want information on, for example "/h /r" will bring up help on the Reading Practice command.
+If you don't want help with a specific command, just type _"/help"_
+
+**_Syntax: "/help [command]"_ OR /h _[command]**_
 
 ## S parameter
 When searching for a word using [Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup) you can add an S parameter.
