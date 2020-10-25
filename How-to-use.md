@@ -3,7 +3,8 @@
 * **[Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup)** - Looks up any word, phrase or sentence
 * **[Translator](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#translator)** - Translates English into Japanese, or Japanese into English
 * **[Kanji Information](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#kanji-information)** - Enter Japanese text and detailed information on all the kanji
-* **Audio** - Downloads audio of various conjugations of a verb (documentation coming soon)
+* **[Audio](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#audio)** - Downloads audio of various conjugations of a verb (documentation coming soon)
+* **[Listening](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#listening)**
 * **[Kanji Test](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#kanji-test)** - Enter Japanese text and get tested on all the kanji
 * **/history** - See you last 40 searches
 * **/b (back)** - Instantly go back to your last search (no internet connection needed)
@@ -74,7 +75,7 @@ If you want female audio then append "!f" to the command, if you want male then 
 
 **_Syntax: /audio [verb/adjective] {!f/m}__**
 
-# Listening
+## Listening
 Generates a listening test where you must listen and type the conjugation the verb/adjective is in. If it's a verb, it will also ask you to conjugate it.
 
 Works for **only** verbs and adjectives.
