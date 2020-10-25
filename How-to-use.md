@@ -50,11 +50,16 @@ _This command contains **"[Last Requests](https://github.com/hopto-dot/Japanese-
 
 ### Last Requests
 To use a **Last Request**, all you have to do is search for a word and then once all the information has been displayed, type one of the following:
-* **"anki"** - this will copy to your clipboard an "anki-friendly" string, it contains the definition of a the word you just searches as well as a kanji breakdown
-* **"kanji"** - this will copy to your clipboard a kanji breakdown of the word you just searched.
+* **"anki"** - copy to your clipboard an "anki-friendly" string, it contains the definition of a the word you just searches as well as a kanji breakdown
+* **"kanji"** - copy to your clipboard a kanji breakdown of the word you just searched.
+* **"audio"** - download audio for the pronunciation of the conjugations of the word you just searched (only words for verbs and adjectives)
+
+You will know that you can use a last request when it says at the bottom in grey (after you have searched something)
 
 ## Translator
 Do '!' then English or Japanese and it will translate English into Japanese, or Japanese into English.
+
+For example: !this is a test translation
 
 ## Kanji Information
 Enter Japanese text and detailed information on all the kanji; the text must be on one line.
@@ -62,38 +67,41 @@ Enter Japanese text and detailed information on all the kanji; the text must be 
 2. enter Japanese text (must contain at least one kanji)
 _**Note: When you search for a word using [Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup), Kanji Information is displayed automatically (unless turned of in the [preferences](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#prefs-command))
 
+## Audio
+Downloads audio of verb or adjective conjugations from [OJAD](http://www.gavo.t.u-tokyo.ac.jp/ojad/search), it will then put it into a folder in the downloads folder called 'Conjugation Audio'. The /listening command uses the functionality of this command to generate a listening test.
+
+If you want female audio then append "!f" to the command, if you want male then you don't need to add anything because it is "!m" by default.
+
+**_Syntax: /audio [verb/adjective] {!f/m}__**
+
+# Listening
+Generates a listening test where you must listen and type the conjugation the verb/adjective is in. If it's a verb, it will also ask you to conjugate it.
+
+Works for **only** verbs and adjectives.
+
+If you want female audio then append "!f" to the command, if you want male then you don't need to add anything because it is "!m" by default.
+
+**_Syntax: /listening [verb/adjective] {!f/m}__**
+
 ## Kanji Test
 Generates a test for a string of kanji that you input.
 1. Do '/k', then input the a line of Japanese Kanji; this can be a Japanese sentence or just kanji alone.
 2. Next, specify what you want to be tested on, type "yes" for each thing you want to be tested on
 3. Type the answers for each kanji - for Kanji meanings if there are a lot of them, you will be asked to enter two.
 
-## Conjugation Practice
-**Note: This feature is a bit broken**
+**_Syntax: /k_**
 
-This command is useful for practising conjugations, it generates a quiz where the program will ask you to conjugate the verb/adjective into different forms, getting conjugates correct will increase you score while failing to conjugate the word correctly decreases it.
+## Conjugation Practice
+This command is useful for practising conjugations, it generates a quiz where the program will ask you to conjugate the verb into the mostly confused forms. It is probably better to use the "/listening" command because it is better to practice conjugating with.
+
+Only works with verbs.
 
 _Syntax: /p [word]_
 
-Replace [word] with a Japanese word, a Japanese word using Romaji (English letters) or an English word. Here are some examples (inside double quotes):
-"/p 習う"
-"/p to learn"
-"/p to become"
-"/p narau"
-"/p omoshiroi"
-
-**Note:**
-**When in the quiz you can only answer using Japanese input and kanji, so for example you would have to input "習った" instead of "ならった" or "naratta".**
-
-## Reading practice
-_/r |[Japanese Sentence] ^ [English Sentence]_
-
-Replace, [Japanese Sentence] with a Japanese sentence and [English Sentence] with its meaning, the "^" **should** be between these two. For more than one sentence, just repeat the pattern like so:
-_/r |[Japanese Sentence] ^ [English Sentence]|[Japanese Sentence] ^ [English Sentence]|[Japanese Sentence] ^ [English Sentence]_
+[verb] can be in romaji, the English definition, kana or kanji.
 
 ## /prefs command
-Type /prefs and you can change program settings
-_(this command is not fully updated, it will be soon)_
+Type /prefs and you can change program settings.
 
 ## /help command
 Get information about a command:
@@ -105,4 +113,16 @@ If you don't want help with a specific command, just type _"/help"_
 ## S parameter
 When searching for a word using [Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup) you can add an S parameter.
 
-This parameter determines the amount of results that are shown, simply type "s=" then a number in the range 1-4. 4 being the least amount of results and 1 being the most, 3 and 4 brings up more advanced information only. 
+This parameter determines the amount of results that are shown when you do a Word Search, simply type "s=" then a number in the range 1-4. 4 being the least amount of results and 1 being the most, 3 and 4 brings up more advanced information only.
+
+If no S parameter is used when searching, the default parameter will be used (this is set inside of preferences)
+
+In the settings you can set up a custom S parameter (s=0) to show exactly what you want.
+
+## Reading practice
+This command is obsolete.
+
+_/r |[Japanese Sentence] ^ [English Sentence]_
+
+Replace, [Japanese Sentence] with a Japanese sentence and [English Sentence] with its meaning, the "^" **should** be between these two. For more than one sentence, just repeat the pattern like so:
+_/r |[Japanese Sentence] ^ [English Sentence]|[Japanese Sentence] ^ [English Sentence]|[Japanese Sentence] ^ [English Sentence]_
