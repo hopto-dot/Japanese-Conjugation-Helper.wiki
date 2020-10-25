@@ -1,0 +1,27 @@
+# Frequently Asked Questions
+
+### Why did you make a console program instead of a program with a user interface?
+1. Because I simply don't have the skill to make a full fledged program, and no time to learn.
+2. While programs with interfaces are easier to navigate, they are usually slowly to do what you want. Typing in commands while sometimes hard to remember what format they should be in, are much quicker than having to do multiple clicks and then type.
+
+### Will the program work on Mac?
+Unfortunately no. I'm pretty sure it won't be supported anytime soon but I _might_ consider it if I run out of new ideas for features.
+
+### Can I request a feature?
+[Yeah sure](https://forms.gle/BB8nx92BViwZ7X5q8)
+
+### What does the program do?
+Well you should read the [Wiki](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use).
+But I'll give a quick summary:
+* Search any type of word to get definitions, if it's a verb or adjective you can get its conjugations
+* Search two things at the same time compare.
+* When searching for a word, you can change how much information is shown using an [S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter).
+* Input a sentence and have it translated **and** broken down into individual words
+* There are multiple tests and practice for kanji, conjugating and listening.
+* Download audio for each conjugation of a verb or adjective
+
+### When did you start working on the program?
+Late June 2020. [v0.4.9](https://github.com/hopto-dot/Japanese-Conjugation-Helper/releases/tag/v0.4.9) was the first version, you may notice that it was released on July 16 but there was when I first put it on GitHub.
+
+### Are you good at Japanese?
+Erm... No.
