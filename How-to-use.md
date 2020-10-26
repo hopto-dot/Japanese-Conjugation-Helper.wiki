@@ -18,11 +18,14 @@
 ***
 # How to use each command:
 **How syntaxes are formatted: 
-When you type in a parameter you type in "[]" or "{}", these are to show the type of parameter in the wiki and how to use them.**
+In this Wiki "[]" and "{}"  are to show the type of parameter in the wiki and how to use them.**
 
 * **Parameters inside [] means it is a required parameter**
 * **Parameters inside {} means it is an optional parameter**
 
+For example: [word] {s=} {number of results}
+
+This means must type in a word, an [S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter) and number of results is optional
 ## Word Lookup
 **_Note: Word Lookup and [Translator](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#translator) are the only commands that don't use a "/"._**
 
