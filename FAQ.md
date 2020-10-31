@@ -24,7 +24,7 @@ But I'll give a quick summary:
 * Download audio for each conjugation of a verb or adjective
 
 ### When did you start working on the program?
-Late June 2020. [v0.4.9](https://github.com/hopto-dot/Japanese-Conjugation-Helper/releases/tag/v0.4.9) was the first version, you may notice that it was released on July 16 but there was when I first put it on GitHub.
+Late June 2020. [v0.4.9](https://github.com/hopto-dot/Japanese-Conjugation-Helper/releases/tag/v0.4.9) was the first version, you may notice that it was released on July 16 but that was when I first put it on GitHub.
 
 ### Are you good at Japanese?
-Erm... No.
+No.
