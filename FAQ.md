@@ -1,5 +1,16 @@
 # Frequently Asked Questions
 
+### What does the program do?
+Well you should read the [Wiki](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use).
+But I'll give a quick summary:
+* Search any type of word to get definitions, if it's a verb or adjective you can get its conjugations
+* Search two things at the same time compare.
+* When searching for a word, you can change how much information is shown using an [S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter).
+* Input a sentence and have it translated **and** broken down into individual words
+* There are multiple tests and practice for kanji, conjugating and listening.
+* Download audio for each conjugation of a verb or adjective
+
+
 ### The program is displaying lots of "⍰", what should I do?
 [Follow these steps](https://github.com/hopto-dot/Japanese-Conjugation-Helper/blob/NETFramework/README.md#if-you-see--being-displayed-where-japanese-characters-are-meant-to-be-then-follow-the-steps-shown-below)
 
@@ -12,16 +23,6 @@ Unfortunately no. I'm pretty sure it won't be supported anytime soon but I _migh
 
 ### Can I request a feature?
 [Yeah sure](https://forms.gle/BB8nx92BViwZ7X5q8)
-
-### What does the program do?
-Well you should read the [Wiki](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use).
-But I'll give a quick summary:
-* Search any type of word to get definitions, if it's a verb or adjective you can get its conjugations
-* Search two things at the same time compare.
-* When searching for a word, you can change how much information is shown using an [S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter).
-* Input a sentence and have it translated **and** broken down into individual words
-* There are multiple tests and practice for kanji, conjugating and listening.
-* Download audio for each conjugation of a verb or adjective
 
 ### When did you start working on the program?
 Late June 2020. [v0.4.9](https://github.com/hopto-dot/Japanese-Conjugation-Helper/releases/tag/v0.4.9) was the first version, you may notice that it was released on July 16 but that was when I first put it on GitHub.
