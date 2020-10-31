@@ -28,4 +28,4 @@ Yeah [here](https://forms.gle/BB8nx92BViwZ7X5q8)
 Late June 2020. [v0.4.9](https://github.com/hopto-dot/Japanese-Conjugation-Helper/releases/tag/v0.4.9) was the first version, you may notice that it was released on July 16 but that was when I first put it on GitHub.
 
 ### Are you good at Japanese?
-No.
+Compared to a native, no.
