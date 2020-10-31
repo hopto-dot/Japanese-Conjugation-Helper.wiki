@@ -31,7 +31,7 @@ This means must type in a word, an [S parameter](https://github.com/hopto-dot/Ja
 
 Word lookup is the most useful command, it shows you many different conjugation of the word you inputted. Nouns will bring up the least information because it doesn't have "conjugations" but instead "tenses".
 
-**You can search two things at the same time using _"&&"_**
+**You can search two things at the same time using _"&&"_ in between two words**
 
 If you search for more than one results (for example "hon 5"), when selecting a result you can type "s=(number)" to change the [S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter) value
 
