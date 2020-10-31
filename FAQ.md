@@ -4,7 +4,7 @@
 [Follow these steps](https://github.com/hopto-dot/Japanese-Conjugation-Helper/blob/NETFramework/README.md#if-you-see--being-displayed-where-japanese-characters-are-meant-to-be-then-follow-the-steps-shown-below)
 
 ### Why did you make a console program instead of a program with a user interface?
-1. Because I simply don't have the skill to make a full fledged program, and no time to learn.
+1. Because I simply don't have the skills to make a full fledged program, and no time to learn.
 2. While programs with interfaces are easier to navigate, they are usually slowly to do what you want. Typing in commands while sometimes hard to remember what format they should be in, are much quicker than having to do multiple clicks and then type.
 
 ### Will the program work on Mac?
