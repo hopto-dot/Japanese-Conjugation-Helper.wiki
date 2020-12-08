@@ -118,7 +118,7 @@ _Syntax: /p [word]_
 [verb] can be in romaji, the English definition, kana or kanji.
 
 ## /prefs command
-Type /prefs and you can change program settings.
+Changes program settings and preferences. [S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter) settings are important to fully utilise the program, while general settings are useful too.
 
 ## /help command
 Get information about a command:
