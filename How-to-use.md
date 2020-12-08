@@ -66,10 +66,12 @@ _**This command contains [Last Requests](https://github.com/hopto-dot/Japanese-C
 * **"hon s=4 20"** this will search for 20 definitions of the word hon (AKA ほん or 本), it will show the smallest amount of information
 
 ### Last Requests
-To use a **Last Request**, all you have to do is search for a word and then once all the information has been displayed, type one of the following:
+To use a **Last Request**, all you have to do is search for a word and then type one of the following:
 * **"anki"** - copy to your clipboard an "anki-friendly" string, it contains the definition of a the word you just searches as well as a kanji breakdown
 * **"kanji"** - copy to your clipboard a kanji definition breakdown of the word you just searched
 * **"audio"** - download audio for the pronunciation of the conjugations of the word you just searched (only words for verbs and adjectives)
+* **'jisho'** - opens up the page for the word on Jisho
+* **'save'** -saves the word to your saved words list, access this list with '/saves'
 
 You will know that you can use a last request when it says at the bottom in grey (after you have searched something)
 
