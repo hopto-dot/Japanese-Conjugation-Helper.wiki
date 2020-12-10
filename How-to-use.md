@@ -1,4 +1,3 @@
-# (Not fully up to with v1.4 things)
 # **Index:**
 ### *Useful commands are in bold*
 * **[Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup)** - Looks up any word, phrase or sentence
