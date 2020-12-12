@@ -65,7 +65,7 @@ _**This command contains [Last Requests](https://github.com/hopto-dot/Japanese-C
 * **"hon s=4 20"** this will search for 20 definitions of the word hon (AKA ほん or 本), it will show the smallest amount of information
 
 ### Last Requests
-Note: If you want to use last requests when using the custom S parameter (0), you must have "Kanji details" on. Do this in [Preferences](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#prefs-command).
+**Note: If you want to use last requests when using the custom S parameter (0), you must have "Kanji details" on. Do this in [Preferences], go to S parameter settings and then choose "1" for "Kanji info".**(https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#prefs-command).
 
 To use a **Last Request**, all you have to do is search for a word and then type one of the following:
 * **"anki"** - copy to your clipboard an "anki-friendly" string, it contains the definition of a the word you just searches as well as a kanji breakdown
@@ -131,7 +131,7 @@ If you don't want help with a specific command, just type _"/help"_
 **_Syntax: "/help [command]"_ OR /h _[command]**_
 
 ## S parameter
-Note: To use [Last Requests](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#last-requests) while using the custom S parameter (0), you must have "Kanji details" on.
+**Note: To use [Last Requests](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#last-requests) while using the custom S parameter (0), you must have "Kanji details" on. Do '/prefs', go to [S parameter](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#s-parameter) settings then have "Kanji details" as '1' (on)**
 
 When searching for a word using [Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup) you can add an S parameter.
 
