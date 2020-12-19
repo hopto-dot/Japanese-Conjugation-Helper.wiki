@@ -94,6 +94,13 @@ If you want female audio then append "!f" to the command, if you want male then 
 
 **_Syntax: /audio [verb/adjective] {!f/m}__**
 
+## Count
+Accurately translate numbers (with or without counters) into its furigana reading.
+**_Syntax: /count (number) {counter}**
+You must specific at least the number, the counter is optional. 
+(Number) must be a numeral (0 not zero)
+{counter} can be in romaji, furigana or English, for example: "nin", "にん" or "people"
+
 ## Listening
 Generates a listening test where you must listen and type the conjugation the verb/adjective is in. If it's a verb, it will also ask you to conjugate it.
 
