@@ -88,19 +88,31 @@ Enter Japanese text and detailed information on all the kanji; the text must be 
 2. enter Japanese text (must contain at least one kanji)
 _**Note: When you search for a word using [Word Lookup](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#word-lookup), Kanji Information is displayed automatically (unless turned of in the [preferences](https://github.com/hopto-dot/Japanese-Conjugation-Helper/wiki/How-to-use#prefs-command))
 
+## Count
+Accurately translate numbers (with or without counters) into its furigana reading. The program outputs two readings if it isn't sure which one to use or outputs one if it has no clue.
+
+**_Syntax: /count (number) {counter}**
+
+* You must specific at least the number, the counter is optional. 
+* (Number) must be a numeral (0 not zero)
+* {counter} can be in romaji, furigana or English, for example: "nin", "にん" or "people"
+
+Examples:
+* /count 3807283 -> さんびゃくはちじゅうまんななせんにひゃくはちじゅうさん
+* /count 8回 -> はっかい
+* /count 86 years old -> はちじゅうろくさい
+* /count 5soku -> ごそく
+* /count 3200 hako -> さんせんにひゃっぱこ
+* /count 18 箱 -> じゅうはっぱこ
+* /count 2 people -> ふたり
+* /count 5 things -> いつつ
+
 ## Audio
 Downloads audio of verb or adjective conjugations from [OJAD](http://www.gavo.t.u-tokyo.ac.jp/ojad/search), it will then put it into a folder in the downloads folder called 'Conjugation Audio'. The /listening command uses the functionality of this command to generate a listening test.
 
 If you want female audio then append "!f" to the command, if you want male then you don't need to add anything because it is "!m" by default.
 
 **_Syntax: /audio [verb/adjective] {!f/m}__**
-
-## Count
-Accurately translate numbers (with or without counters) into its furigana reading.
-**_Syntax: /count (number) {counter}**
-You must specific at least the number, the counter is optional. 
-(Number) must be a numeral (0 not zero)
-{counter} can be in romaji, furigana or English, for example: "nin", "にん" or "people"
 
 ## Listening
 Generates a listening test where you must listen and type the conjugation the verb/adjective is in. If it's a verb, it will also ask you to conjugate it.
