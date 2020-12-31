@@ -2,7 +2,7 @@
 ## The program keeps crashing, what should I do?
 Try this:
 1. do '/prefs'
-2. select 'Reset ALL settings', this could be option 3
+2. select 'Reset ALL settings', this should be option 3
 3. then type 'yes' to confirm
 If you're still having problems, create an [issue](https://github.com/hopto-dot/Japanese-Conjugation-Helper/issues) for the project or describe your issue [here](https://forms.gle/WNV1s41cWKrjSMhH6)
 
