@@ -33,7 +33,7 @@ But I'll give a quick summary:
 ***
 
 ### Will the program work on Mac?
-Unfortunately no. I'm pretty sure it won't be supported anytime soon but I _might_ consider it if I run out of new ideas for features.
+Unfortunately no.
 
 ***
 
