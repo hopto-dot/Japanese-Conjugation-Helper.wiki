@@ -48,7 +48,7 @@ Late June 2020. [v0.4.9](https://github.com/hopto-dot/Japanese-Conjugation-Helpe
 ***
 
 ### Are you good at Japanese?
-No.
+No[.](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 ***
 
