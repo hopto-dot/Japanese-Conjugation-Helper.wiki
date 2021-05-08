@@ -27,18 +27,17 @@ But I'll give a quick summary:
 ***
 
 ### Why did you make a console program instead of a program with a user interface?
-1. Because I simply don't have the skills to make a full-fledged program, and no time to learn (yet)
-2. While programs with interfaces are easier to navigate, they can often be slow to achieve what you want. While it is sometimes hard to remember what format commands should be in, it is much quicker than having to do multiple clicks and then search.
+I am actually remaking the program from ground up which will have an interface
 
 ***
 
 ### Will the program work on Mac?
-Unfortunately no.
+Unfortunately no :(
 
 ***
 
 ### Can I request a feature or report bugs?
-Yeah [here](https://forms.gle/BB8nx92BViwZ7X5q8) ;)
+I am no longer working on this repository, but I am actually remaking the program from ground up which will have an interface
 
 ***
 
